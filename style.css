@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#app {
+    max-width: 350px;
+    margin: auto;
+}
+
+button {
+    background: #1e90ff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 18px;
+    border-radius: 8px;
+    color: white;
+    width: 100%;
+    margin-top: 20px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 15px;
+}
